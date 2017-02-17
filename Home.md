@@ -2,5 +2,6 @@
 
 ### Lehrende in der Medieninformatik
 
-* Bartz-Beielstein, Thomas
-  https://www.th-koeln.de/personen/thomas.bartz-beielstein/
+* ### Lehrende in der Medieninformatik
+
+* Bartz-Beielstein, Thomas  https://www.th-koeln.de/personen/thomas.bartz-beielstein/
